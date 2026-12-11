@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./Bannière néon d’une développeuse IA voilée.png"
+    src="./Bannière.png"
     width="100%"
     alt="Building the future with Software and AI"
   />
